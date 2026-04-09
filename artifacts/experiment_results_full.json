@@ -1,0 +1,145 @@
+{
+  "dataset": {
+    "path": "data\\playstore_reviews_social_12k_labeled.csv",
+    "total_rows_after_cleaning": 11791,
+    "label_distribution": {
+      "positive": 5524,
+      "negative": 5112,
+      "neutral": 1155
+    }
+  },
+  "experiments": [
+    {
+      "name": "exp1_word_tfidf_logreg_80_20",
+      "train_size": 0.8,
+      "test_size": 0.2,
+      "train_acc": 0.9556827820186599,
+      "test_acc": 0.857566765578635,
+      "macro_f1": 0.770201257007411,
+      "weighted_f1": 0.8562603587533283,
+      "classification_report": {
+        "negative": {
+          "precision": 0.86328125,
+          "recall": 0.8641251221896383,
+          "f1-score": 0.8637029799706888,
+          "support": 1023.0
+        },
+        "neutral": {
+          "precision": 0.5488372093023256,
+          "recall": 0.5108225108225108,
+          "f1-score": 0.5291479820627802,
+          "support": 231.0
+        },
+        "positive": {
+          "precision": 0.9116071428571428,
+          "recall": 0.9239819004524887,
+          "f1-score": 0.917752808988764,
+          "support": 1105.0
+        },
+        "accuracy": 0.857566765578635,
+        "macro avg": {
+          "precision": 0.7745752007198229,
+          "recall": 0.7663098444882127,
+          "f1-score": 0.770201257007411,
+          "support": 2359.0
+        },
+        "weighted avg": {
+          "precision": 0.8551267515709963,
+          "recall": 0.857566765578635,
+          "f1-score": 0.8562603587533283,
+          "support": 2359.0
+        }
+      }
+    },
+    {
+      "name": "exp2_hybrid_tfidf_linearsvc_80_20",
+      "train_size": 0.8,
+      "test_size": 0.2,
+      "train_acc": 0.9975614927905004,
+      "test_acc": 0.8685883849088597,
+      "macro_f1": 0.7773095925213953,
+      "weighted_f1": 0.8668950774754668,
+      "classification_report": {
+        "negative": {
+          "precision": 0.874031007751938,
+          "recall": 0.8817204301075269,
+          "f1-score": 0.8778588807785888,
+          "support": 1023.0
+        },
+        "neutral": {
+          "precision": 0.5523809523809524,
+          "recall": 0.5021645021645021,
+          "f1-score": 0.5260770975056689,
+          "support": 231.0
+        },
+        "positive": {
+          "precision": 0.9230080572963295,
+          "recall": 0.9330316742081448,
+          "f1-score": 0.927992799279928,
+          "support": 1105.0
+        },
+        "accuracy": 0.8685883849088597,
+        "macro avg": {
+          "precision": 0.7831400058097401,
+          "recall": 0.7723055354933912,
+          "f1-score": 0.7773095925213953,
+          "support": 2359.0
+        },
+        "weighted avg": {
+          "precision": 0.8654758898866795,
+          "recall": 0.8685883849088597,
+          "f1-score": 0.8668950774754668,
+          "support": 2359.0
+        }
+      }
+    },
+    {
+      "name": "exp3_char_tfidf_mlp_70_30",
+      "train_size": 0.7,
+      "test_size": 0.3,
+      "train_acc": 0.9532291288016479,
+      "test_acc": 0.8685698134539288,
+      "macro_f1": 0.7746899816695335,
+      "weighted_f1": 0.8654671904117229,
+      "classification_report": {
+        "negative": {
+          "precision": 0.8674698795180723,
+          "recall": 0.8917861799217731,
+          "f1-score": 0.8794599807135969,
+          "support": 1534.0
+        },
+        "neutral": {
+          "precision": 0.5729166666666666,
+          "recall": 0.4755043227665706,
+          "f1-score": 0.5196850393700787,
+          "support": 347.0
+        },
+        "positive": {
+          "precision": 0.9205020920502092,
+          "recall": 0.9293904646952323,
+          "f1-score": 0.924924924924925,
+          "support": 1657.0
+        },
+        "accuracy": 0.8685698134539288,
+        "macro avg": {
+          "precision": 0.7869628794116493,
+          "recall": 0.7655603224611921,
+          "f1-score": 0.7746899816695335,
+          "support": 3538.0
+        },
+        "weighted avg": {
+          "precision": 0.863417988988483,
+          "recall": 0.8685698134539288,
+          "f1-score": 0.8654671904117229,
+          "support": 3538.0
+        }
+      }
+    }
+  ],
+  "best_model": {
+    "name": "exp2_hybrid_tfidf_linearsvc_80_20",
+    "path": "artifacts\\best_sentiment_model.joblib",
+    "test_acc": 0.8685883849088597,
+    "macro_f1": 0.7773095925213953
+  }
+}
